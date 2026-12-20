@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "sass": "1.109.0",
-    "vanilla-framework": "4.62.4"
+    "vanilla-framework": "4.63.0"
   },
   "engines": {
     "node": ">=10.0.0",
