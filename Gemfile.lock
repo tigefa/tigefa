@@ -120,7 +120,7 @@ GEM
       activesupport (>= 6.1)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.3.1)
+    image_processing (2.3.4)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -384,7 +384,7 @@ DEPENDENCIES
   bundler-audit
   capybara
   debug
-  image_processing (~> 2.0)
+  image_processing (~> 2.3)
   importmap-rails
   jbuilder
   kamal
